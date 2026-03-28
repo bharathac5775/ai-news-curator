@@ -1,0 +1,8 @@
+# AI News Curator - Environment
+venv/
+__pycache__/
+*.pyc
+.env
+data/*.csv
+logs/
+mongodb_data/
