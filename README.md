@@ -179,6 +179,4 @@ ai-news-curator/
 - Keep using `.env.example` for shared configuration
 - If a key was ever exposed, rotate it from the Nova Act portal
 
-## License
 
-MIT
